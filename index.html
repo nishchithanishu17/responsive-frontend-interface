@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">TaskFlow.</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#tasks">Tasks</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="header">
+            <div>
+                <h1>Welcome Back!</h1>
+                <p>Manage your daily tasks efficiently.</p>
+            </div>
+            <button onclick="showForm()">+ Add New Task</button>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="total">3</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="pending">2</h2>
+                <p>Pending Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="done">1</h2>
+                <p>Completed Tasks</p>
+            </div>
+        </section>
+
+        <section class="task-section" id="tasks">
+            <h2>My Tasks</h2>
+
+            <div id="taskList">
+
+                <div class="task">
+                    <div class="task-info">
+                        <h3>Complete Website Design</h3>
+                        <p>Due: Today</p>
+                    </div>
+                    <div class="task-actions">
+                        <span class="status">Pending</span>
+                        <button onclick="completeTask(this)">Done</button>
+                        <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <div class="task-info">
+                        <h3>Learn JavaScript</h3>
+                        <p>Due: Tomorrow</p>
+                    </div>
+                    <div class="task-actions">
+                        <span class="status">Pending</span>
+                        <button onclick="completeTask(this)">Done</button>
+                        <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <div class="task-info">
+                        <h3>Practice HTML and CSS</h3>
+                        <p>Due: Yesterday</p>
+                    </div>
+                    <div class="task-actions">
+                        <span class="status completed">Completed</span>
+                        <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="add-form" id="addForm">
+                <input type="text" id="taskInput" placeholder="Enter your new task...">
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TaskFlow. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
